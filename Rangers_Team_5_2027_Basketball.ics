@@ -1,0 +1,103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//Rangers 5 Basketball Schedule//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rangers 5 Basketball
+X-WR-TIMEZONE:America/New_York
+BEGIN:VEVENT
+UID:e0c93178-97f3-4ef7-a294-6bc376b40e9f@chatgpt
+DTSTAMP:20261212T150946Z
+DTSTART;VALUE=DATE:20270102
+SUMMARY:Rangers 5 — Youth Picture Day
+DESCRIPTION:Youth Picture Day for the 2027 Boys 3rd & 4th Ranger Basketball program. Time not specified in the published schedule. All dates\, times\, and locations are subject to change.
+LOCATION:Garfield Middle School Gym
+END:VEVENT
+BEGIN:VEVENT
+UID:ceb8ef46-bcf0-4fcd-9f7f-577f46946a66@chatgpt
+DTSTAMP:20261212T150946Z
+DTSTART;VALUE=DATE:20270227
+SUMMARY:Rangers 5 — BYE (No Game)
+DESCRIPTION:Rangers 5 has a bye this weekend\; no game is listed. All dates\, times\, and locations are subject to change.
+LOCATION:Garfield
+END:VEVENT
+BEGIN:VEVENT
+UID:bb4e0905-481b-4bf2-bcbd-2e28d8b28e92@chatgpt
+DTSTAMP:20261212T150946Z
+DTSTART;VALUE=DATE:20270313
+SUMMARY:Rangers 5 — End-of-Season Tournament
+DESCRIPTION:End-of-season tournament date listed on the league schedule. Start time and location were not specified. All dates\, times\, and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:0a3a9bb7-1806-4a9b-8365-f76c377bad62@chatgpt
+DTSTAMP:20261212T150946Z
+DTSTART;TZID=America/New_York:20270109T110000
+DTEND;TZID=America/New_York:20270109T120000
+SUMMARY:Rangers 5 vs. Rangers 6 (Home)
+LOCATION:Garfield
+DESCRIPTION:Rangers 5 is listed as the home team. Scheduled duration set to 1 hour for the calendar\; the source schedule lists start times only. All dates\, times\, and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:9567b396-30e4-4eb1-99e5-936191a68f10@chatgpt
+DTSTAMP:20261212T150946Z
+DTSTART;TZID=America/New_York:20270116T110000
+DTEND;TZID=America/New_York:20270116T120000
+SUMMARY:Rangers 4 vs. Rangers 5 (Away)
+LOCATION:Garfield
+DESCRIPTION:Rangers 5 is listed as the away team. Scheduled duration set to 1 hour for the calendar\; the source schedule lists start times only. All dates\, times\, and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:21cf43b7-6668-4f9f-bbfc-902b9ee42dc0@chatgpt
+DTSTAMP:20261212T150946Z
+DTSTART;TZID=America/New_York:20270123T080000
+DTEND;TZID=America/New_York:20270123T090000
+SUMMARY:Rangers 2 vs. Rangers 5 (Away)
+LOCATION:Garfield
+DESCRIPTION:Rangers 5 is listed as the away team. Scheduled duration set to 1 hour for the calendar\; the source schedule lists start times only. All dates\, times\, and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:b9fd1f0b-9fe8-4a3b-a3a7-460091ef9946@chatgpt
+DTSTAMP:20261212T150946Z
+DTSTART;TZID=America/New_York:20270130T090000
+DTEND;TZID=America/New_York:20270130T100000
+SUMMARY:Rangers 9 vs. Rangers 5 (Away)
+LOCATION:Garfield
+DESCRIPTION:Rangers 5 is listed as the away team. Scheduled duration set to 1 hour for the calendar\; the source schedule lists start times only. All dates\, times\, and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:db062bbf-f41e-4940-a0b8-730fc2a5a9e6@chatgpt
+DTSTAMP:20261212T150946Z
+DTSTART;TZID=America/New_York:20270206T090000
+DTEND;TZID=America/New_York:20270206T100000
+SUMMARY:Rangers 7 vs. Rangers 5 (Away)
+LOCATION:Garfield
+DESCRIPTION:Rangers 5 is listed as the away team. Scheduled duration set to 1 hour for the calendar\; the source schedule lists start times only. All dates\, times\, and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:37e84737-0d77-49ed-8a3a-2fcc28701211@chatgpt
+DTSTAMP:20261212T150946Z
+DTSTART;TZID=America/New_York:20270213T080000
+DTEND;TZID=America/New_York:20270213T090000
+SUMMARY:Rangers 5 vs. Rangers 1 (Home)
+LOCATION:Garfield
+DESCRIPTION:Rangers 5 is listed as the home team. Scheduled duration set to 1 hour for the calendar\; the source schedule lists start times only. All dates\, times\, and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:90436d6b-99a7-4749-a80e-f38e1192ef04@chatgpt
+DTSTAMP:20261212T150946Z
+DTSTART;TZID=America/New_York:20270220T100000
+DTEND;TZID=America/New_York:20270220T110000
+SUMMARY:Rangers 5 vs. Rangers 3 (Home)
+LOCATION:Garfield
+DESCRIPTION:Rangers 5 is listed as the home team. Scheduled duration set to 1 hour for the calendar\; the source schedule lists start times only. All dates\, times\, and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:70fb9be8-ff12-4a59-b338-e83f1a152641@chatgpt
+DTSTAMP:20261212T150946Z
+DTSTART;TZID=America/New_York:20270306T110000
+DTEND;TZID=America/New_York:20270306T120000
+SUMMARY:Rangers 5 vs. Rangers 8 (Home)
+LOCATION:Garfield
+DESCRIPTION:Rangers 5 is listed as the home team. Scheduled duration set to 1 hour for the calendar\; the source schedule lists start times only. All dates\, times\, and locations are subject to change.
+END:VEVENT
+END:VCALENDAR
