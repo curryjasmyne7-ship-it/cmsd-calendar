@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//Rangers Team 8 Basketball 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rangers Team 8 Basketball 2027
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:STANDARD
+DTSTART:20261101T020000
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:20270314T020000
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:120d505b-0867-4443-a691-2efd96eef4bc@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART:20270102
+DTEND:20270103
+SUMMARY:Rangers Youth Picture Day
+LOCATION:Garfield Middle School Gym\, Lakewood\, OH
+DESCRIPTION:Youth Picture Day for the Ranger basketball program.
+END:VEVENT
+BEGIN:VEVENT
+UID:0202fabf-d081-442b-b933-cf3576f177ba@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART;TZID=America/New_York:20270109T140000
+DTEND;TZID=America/New_York:20270109T150000
+SUMMARY:Rangers 8 vs Rangers 4
+LOCATION:Garfield Middle School\, Lakewood\, OH
+DESCRIPTION:Rangers 8 is the home team. Schedule times and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:e50677a9-e235-406d-93f7-a21d685f8dcc@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART;TZID=America/New_York:20270116T150000
+DTEND;TZID=America/New_York:20270116T160000
+SUMMARY:Rangers 5 vs Rangers 8
+LOCATION:Garfield Middle School\, Lakewood\, OH
+DESCRIPTION:Rangers 8 is the away team. Schedule times and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:414ede77-5ed4-42c6-8e66-0daf3f527999@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART;TZID=America/New_York:20270123T160000
+DTEND;TZID=America/New_York:20270123T170000
+SUMMARY:Rangers 8 vs Rangers 6
+LOCATION:Garfield Middle School\, Lakewood\, OH
+DESCRIPTION:Rangers 8 is the home team. Schedule times and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:07295474-ec9a-44a0-9d7c-579815c8b4a2@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART;TZID=America/New_York:20270130T130000
+DTEND;TZID=America/New_York:20270130T140000
+SUMMARY:Rangers 7 vs Rangers 8
+LOCATION:Garfield Middle School\, Lakewood\, OH
+DESCRIPTION:Rangers 8 is the away team. Schedule times and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:66b071c9-150c-4256-83a4-beb6dbfae9dd@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART;TZID=America/New_York:20270206T120000
+DTEND;TZID=America/New_York:20270206T130000
+SUMMARY:Rangers 8 vs Rangers 10
+LOCATION:Garfield Middle School\, Lakewood\, OH
+DESCRIPTION:Rangers 8 is the home team. Schedule times and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:0df30650-fea6-4827-8a0b-4c888fd2d42f@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART;TZID=America/New_York:20270213T160000
+DTEND;TZID=America/New_York:20270213T170000
+SUMMARY:Rangers 9 vs Rangers 8
+LOCATION:Garfield Middle School\, Lakewood\, OH
+DESCRIPTION:Rangers 8 is the away team. Schedule times and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:4b4fed1e-aa27-4fe7-9046-c400ae1c4eba@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART;TZID=America/New_York:20270220T150000
+DTEND;TZID=America/New_York:20270220T160000
+SUMMARY:Rangers 8 vs Rangers 1
+LOCATION:Garfield Middle School\, Lakewood\, OH
+DESCRIPTION:Rangers 8 is the home team. Schedule times and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:0de244fa-96a8-434a-87b3-1378835f0cab@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART;TZID=America/New_York:20270227T120000
+DTEND;TZID=America/New_York:20270227T130000
+SUMMARY:Rangers 2 vs Rangers 8
+LOCATION:Garfield Middle School\, Lakewood\, OH
+DESCRIPTION:Rangers 8 is the away team. Schedule times and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:66ebb371-39d1-47eb-a593-fae2122e7d62@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART;TZID=America/New_York:20270306T140000
+DTEND;TZID=America/New_York:20270306T150000
+SUMMARY:Rangers 8 vs Rangers 3
+LOCATION:Garfield Middle School\, Lakewood\, OH
+DESCRIPTION:Rangers 8 is the home team. Schedule times and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:7c1895b4-d830-410b-a828-53c130a146e9@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART;TZID=America/New_York:20270313T130000
+DTEND;TZID=America/New_York:20270313T140000
+SUMMARY:Rangers 4 vs Rangers 8
+LOCATION:Garfield Middle School\, Lakewood\, OH
+DESCRIPTION:Rangers 8 is the away team. Schedule times and locations are subject to change.
+END:VEVENT
+BEGIN:VEVENT
+UID:434f5652-2823-4686-b96c-2b3592294675@chatgpt
+DTSTAMP:20261212T153558Z
+DTSTART:20270320
+DTEND:20270321
+SUMMARY:Rangers Basketball End-of-Season Tournament
+DESCRIPTION:End-of-season tournament date listed on the schedule\; time and location not specified.
+END:VEVENT
+END:VCALENDAR
